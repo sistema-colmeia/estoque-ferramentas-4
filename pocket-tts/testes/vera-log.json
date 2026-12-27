@@ -1,0 +1,40 @@
+frase 1: gen 3.26s dur 6.48s rtf 0.503
+frase 2: gen 4.19s dur 9.04s rtf 0.464
+frase 3: gen 5.58s dur 9.92s rtf 0.563
+frase 4: gen 4.67s dur 9.92s rtf 0.471
+{
+ "carga_modelo_s": 1.07,
+ "carga_voz_s": 0.03,
+ "sample_rate": 24000,
+ "pico_ram_mb": 1016.2,
+ "resultados": [
+  {
+   "frase": 1,
+   "gen_s": 3.26,
+   "dur_s": 6.48,
+   "rtf": 0.503,
+   "arquivo": "testes/vera-s1.wav"
+  },
+  {
+   "frase": 2,
+   "gen_s": 4.19,
+   "dur_s": 9.04,
+   "rtf": 0.464,
+   "arquivo": "testes/vera-s2.wav"
+  },
+  {
+   "frase": 3,
+   "gen_s": 5.58,
+   "dur_s": 9.92,
+   "rtf": 0.563,
+   "arquivo": "testes/vera-s3.wav"
+  },
+  {
+   "frase": 4,
+   "gen_s": 4.67,
+   "dur_s": 9.92,
+   "rtf": 0.471,
+   "arquivo": "testes/vera-s4.wav"
+  }
+ ]
+}

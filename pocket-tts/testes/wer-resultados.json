@@ -1,0 +1,856 @@
+{
+ "rafael": {
+  "frases": [
+   {
+    "frase": 1,
+    "ref": "Meu coração bateu mais forte quando ouvi exatamente o que vocês estavam gerando naquele instante.",
+    "hyp": " Meu coração bateu mais forte quando ouvi exatamente o que vocês estavam gerando naquele  instante.",
+    "wer_acentos": 0.0,
+    "wer_sem_acentos": 0.0,
+    "palavras": [
+     {
+      "w": " Meu",
+      "ini": 0.0,
+      "fim": 0.82
+     },
+     {
+      "w": " coração",
+      "ini": 0.82,
+      "fim": 1.14
+     },
+     {
+      "w": " bateu",
+      "ini": 1.14,
+      "fim": 1.58
+     },
+     {
+      "w": " mais",
+      "ini": 1.58,
+      "fim": 1.78
+     },
+     {
+      "w": " forte",
+      "ini": 1.78,
+      "fim": 2.14
+     },
+     {
+      "w": " quando",
+      "ini": 2.14,
+      "fim": 2.42
+     },
+     {
+      "w": " ouvi",
+      "ini": 2.42,
+      "fim": 2.7
+     },
+     {
+      "w": " exatamente",
+      "ini": 2.7,
+      "fim": 2.96
+     },
+     {
+      "w": " o",
+      "ini": 2.96,
+      "fim": 3.4
+     },
+     {
+      "w": " que",
+      "ini": 3.4,
+      "fim": 3.46
+     },
+     {
+      "w": " vocês",
+      "ini": 3.46,
+      "fim": 3.8
+     },
+     {
+      "w": " estavam",
+      "ini": 3.8,
+      "fim": 4.2
+     },
+     {
+      "w": " gerando",
+      "ini": 4.2,
+      "fim": 4.58
+     },
+     {
+      "w": " naquele",
+      "ini": 4.58,
+      "fim": 4.92
+     },
+     {
+      "w": " instante.",
+      "ini": 4.92,
+      "fim": 5.42
+     }
+    ]
+   },
+   {
+    "frase": 2,
+    "ref": "Em mil novecentos e noventa e nove, ele completou vinte e cinco anos e ganhou trezentos e cinquenta reais de presente.",
+    "hyp": " Em 1999, ele completou 25 anos e ganhou R$ 350 de presente.",
+    "wer_acentos": 61.9,
+    "wer_sem_acentos": 61.9,
+    "palavras": [
+     {
+      "w": " Em",
+      "ini": 0.0,
+      "fim": 0.42
+     },
+     {
+      "w": " 1999,",
+      "ini": 0.42,
+      "fim": 1.82
+     },
+     {
+      "w": " ele",
+      "ini": 2.26,
+      "fim": 2.66
+     },
+     {
+      "w": " completou",
+      "ini": 2.66,
+      "fim": 3.18
+     },
+     {
+      "w": " 25",
+      "ini": 3.18,
+      "fim": 3.76
+     },
+     {
+      "w": " anos",
+      "ini": 3.76,
+      "fim": 4.28
+     },
+     {
+      "w": " e",
+      "ini": 4.28,
+      "fim": 4.48
+     },
+     {
+      "w": " ganhou",
+      "ini": 4.48,
+      "fim": 4.72
+     },
+     {
+      "w": " R",
+      "ini": 4.72,
+      "fim": 4.88
+     },
+     {
+      "w": "$",
+      "ini": 4.88,
+      "fim": 5.12
+     },
+     {
+      "w": " 350",
+      "ini": 5.12,
+      "fim": 5.68
+     },
+     {
+      "w": " de",
+      "ini": 5.68,
+      "fim": 6.18
+     },
+     {
+      "w": " presente.",
+      "ini": 6.18,
+      "fim": 6.58
+     }
+    ]
+   },
+   {
+    "frase": 3,
+    "ref": "Naquela noite, a chuva caía sem parar sobre o telhado da casa velha, e ninguém imaginava que, ao amanhecer, tudo teria mudado para sempre.",
+    "hyp": " Naquela noite, a chuva caía sem parar sobre o telhado da casa velha e ninguém imaginava que, ao amanhecer, tudo teria mudado para sempre.",
+    "wer_acentos": 0.0,
+    "wer_sem_acentos": 0.0,
+    "palavras": [
+     {
+      "w": " Naquela",
+      "ini": 0.0,
+      "fim": 0.84
+     },
+     {
+      "w": " noite,",
+      "ini": 0.84,
+      "fim": 1.24
+     },
+     {
+      "w": " a",
+      "ini": 1.68,
+      "fim": 1.78
+     },
+     {
+      "w": " chuva",
+      "ini": 1.78,
+      "fim": 2.0
+     },
+     {
+      "w": " caía",
+      "ini": 2.0,
+      "fim": 2.36
+     },
+     {
+      "w": " sem",
+      "ini": 2.36,
+      "fim": 2.58
+     },
+     {
+      "w": " parar",
+      "ini": 2.58,
+      "fim": 2.9
+     },
+     {
+      "w": " sobre",
+      "ini": 2.9,
+      "fim": 3.16
+     },
+     {
+      "w": " o",
+      "ini": 3.16,
+      "fim": 3.26
+     },
+     {
+      "w": " telhado",
+      "ini": 3.26,
+      "fim": 3.64
+     },
+     {
+      "w": " da",
+      "ini": 3.64,
+      "fim": 3.78
+     },
+     {
+      "w": " casa",
+      "ini": 3.78,
+      "fim": 4.0
+     },
+     {
+      "w": " velha",
+      "ini": 4.0,
+      "fim": 4.52
+     },
+     {
+      "w": " e",
+      "ini": 4.52,
+      "fim": 4.86
+     },
+     {
+      "w": " ninguém",
+      "ini": 4.86,
+      "fim": 5.1
+     },
+     {
+      "w": " imaginava",
+      "ini": 5.1,
+      "fim": 5.7
+     },
+     {
+      "w": " que,",
+      "ini": 5.7,
+      "fim": 5.92
+     },
+     {
+      "w": " ao",
+      "ini": 6.26,
+      "fim": 6.38
+     },
+     {
+      "w": " amanhecer,",
+      "ini": 6.38,
+      "fim": 6.98
+     },
+     {
+      "w": " tudo",
+      "ini": 7.44,
+      "fim": 7.64
+     },
+     {
+      "w": " teria",
+      "ini": 7.64,
+      "fim": 7.94
+     },
+     {
+      "w": " mudado",
+      "ini": 7.94,
+      "fim": 8.4
+     },
+     {
+      "w": " para",
+      "ini": 8.4,
+      "fim": 8.62
+     },
+     {
+      "w": " sempre.",
+      "ini": 8.62,
+      "fim": 9.06
+     }
+    ]
+   },
+   {
+    "frase": 4,
+    "ref": "O cachorro olhou para a porta, depois para o dono, e naquele silêncio cheio de significado, os dois entenderam exatamente o que precisava ser feito.",
+    "hyp": " O cachorro rolhou para a porta, depois para o dono, e naquele silêncio cheio de significado,  os dois entenderam exatamente o que precisava ser feito.",
+    "wer_acentos": 4.0,
+    "wer_sem_acentos": 4.0,
+    "palavras": [
+     {
+      "w": " O",
+      "ini": 0.0,
+      "fim": 0.58
+     },
+     {
+      "w": " cachorro",
+      "ini": 0.58,
+      "fim": 0.9
+     },
+     {
+      "w": " rolhou",
+      "ini": 0.9,
+      "fim": 1.14
+     },
+     {
+      "w": " para",
+      "ini": 1.14,
+      "fim": 1.32
+     },
+     {
+      "w": " a",
+      "ini": 1.32,
+      "fim": 1.42
+     },
+     {
+      "w": " porta,",
+      "ini": 1.42,
+      "fim": 1.8
+     },
+     {
+      "w": " depois",
+      "ini": 1.98,
+      "fim": 2.18
+     },
+     {
+      "w": " para",
+      "ini": 2.18,
+      "fim": 2.44
+     },
+     {
+      "w": " o",
+      "ini": 2.44,
+      "fim": 2.52
+     },
+     {
+      "w": " dono,",
+      "ini": 2.52,
+      "fim": 3.0
+     },
+     {
+      "w": " e",
+      "ini": 3.2,
+      "fim": 3.26
+     },
+     {
+      "w": " naquele",
+      "ini": 3.26,
+      "fim": 3.52
+     },
+     {
+      "w": " silêncio",
+      "ini": 3.52,
+      "fim": 4.08
+     },
+     {
+      "w": " cheio",
+      "ini": 4.08,
+      "fim": 4.48
+     },
+     {
+      "w": " de",
+      "ini": 4.48,
+      "fim": 4.56
+     },
+     {
+      "w": " significado,",
+      "ini": 4.56,
+      "fim": 5.42
+     },
+     {
+      "w": " os",
+      "ini": 5.72,
+      "fim": 5.82
+     },
+     {
+      "w": " dois",
+      "ini": 5.82,
+      "fim": 6.0
+     },
+     {
+      "w": " entenderam",
+      "ini": 6.0,
+      "fim": 6.62
+     },
+     {
+      "w": " exatamente",
+      "ini": 6.62,
+      "fim": 6.92
+     },
+     {
+      "w": " o",
+      "ini": 6.92,
+      "fim": 7.4
+     },
+     {
+      "w": " que",
+      "ini": 7.4,
+      "fim": 7.46
+     },
+     {
+      "w": " precisava",
+      "ini": 7.46,
+      "fim": 7.96
+     },
+     {
+      "w": " ser",
+      "ini": 7.96,
+      "fim": 8.16
+     },
+     {
+      "w": " feito.",
+      "ini": 8.16,
+      "fim": 8.52
+     }
+    ]
+   }
+  ],
+  "global_acentos": 16.47,
+  "global_sem_acentos": 16.47
+ },
+ "vera": {
+  "frases": [
+   {
+    "frase": 1,
+    "ref": "Meu coração bateu mais forte quando ouvi exatamente o que vocês estavam gerando naquele instante.",
+    "hyp": " Meu coração bateu mais forte quando ouvi exatamente o que vocês estavam gerando naquele instante.",
+    "wer_acentos": 0.0,
+    "wer_sem_acentos": 0.0,
+    "palavras": [
+     {
+      "w": " Meu",
+      "ini": 0.0,
+      "fim": 0.38
+     },
+     {
+      "w": " coração",
+      "ini": 0.38,
+      "fim": 0.76
+     },
+     {
+      "w": " bateu",
+      "ini": 0.76,
+      "fim": 1.2
+     },
+     {
+      "w": " mais",
+      "ini": 1.2,
+      "fim": 1.38
+     },
+     {
+      "w": " forte",
+      "ini": 1.38,
+      "fim": 1.9
+     },
+     {
+      "w": " quando",
+      "ini": 1.9,
+      "fim": 2.46
+     },
+     {
+      "w": " ouvi",
+      "ini": 2.46,
+      "fim": 2.72
+     },
+     {
+      "w": " exatamente",
+      "ini": 2.72,
+      "fim": 2.98
+     },
+     {
+      "w": " o",
+      "ini": 2.98,
+      "fim": 3.52
+     },
+     {
+      "w": " que",
+      "ini": 3.52,
+      "fim": 3.62
+     },
+     {
+      "w": " vocês",
+      "ini": 3.62,
+      "fim": 4.02
+     },
+     {
+      "w": " estavam",
+      "ini": 4.02,
+      "fim": 4.74
+     },
+     {
+      "w": " gerando",
+      "ini": 4.74,
+      "fim": 5.28
+     },
+     {
+      "w": " naquele",
+      "ini": 5.28,
+      "fim": 5.58
+     },
+     {
+      "w": " instante.",
+      "ini": 5.58,
+      "fim": 6.12
+     }
+    ]
+   },
+   {
+    "frase": 2,
+    "ref": "Em mil novecentos e noventa e nove, ele completou vinte e cinco anos e ganhou trezentos e cinquenta reais de presente.",
+    "hyp": " Em 1999, ele completou 25 anos e ganhou R$ 350 de presente.",
+    "wer_acentos": 61.9,
+    "wer_sem_acentos": 61.9,
+    "palavras": [
+     {
+      "w": " Em",
+      "ini": 0.0,
+      "fim": 0.3
+     },
+     {
+      "w": " 1999,",
+      "ini": 0.3,
+      "fim": 2.54
+     },
+     {
+      "w": " ele",
+      "ini": 3.04,
+      "fim": 3.38
+     },
+     {
+      "w": " completou",
+      "ini": 3.38,
+      "fim": 3.92
+     },
+     {
+      "w": " 25",
+      "ini": 3.92,
+      "fim": 4.32
+     },
+     {
+      "w": " anos",
+      "ini": 4.32,
+      "fim": 5.04
+     },
+     {
+      "w": " e",
+      "ini": 5.04,
+      "fim": 5.62
+     },
+     {
+      "w": " ganhou",
+      "ini": 5.62,
+      "fim": 5.92
+     },
+     {
+      "w": " R",
+      "ini": 5.92,
+      "fim": 6.14
+     },
+     {
+      "w": "$",
+      "ini": 6.14,
+      "fim": 7.4
+     },
+     {
+      "w": " 350",
+      "ini": 7.4,
+      "fim": 7.4
+     },
+     {
+      "w": " de",
+      "ini": 7.4,
+      "fim": 8.06
+     },
+     {
+      "w": " presente.",
+      "ini": 8.06,
+      "fim": 8.48
+     }
+    ]
+   },
+   {
+    "frase": 3,
+    "ref": "Naquela noite, a chuva caía sem parar sobre o telhado da casa velha, e ninguém imaginava que, ao amanhecer, tudo teria mudado para sempre.",
+    "hyp": " Naquela noite, a chuva caía sem parar sobre o telhado da casa velha,  e ninguém imaginava que, ao amanhecer, tudo teria mudado para sempre.",
+    "wer_acentos": 0.0,
+    "wer_sem_acentos": 0.0,
+    "palavras": [
+     {
+      "w": " Naquela",
+      "ini": 0.0,
+      "fim": 0.46
+     },
+     {
+      "w": " noite,",
+      "ini": 0.46,
+      "fim": 0.84
+     },
+     {
+      "w": " a",
+      "ini": 1.24,
+      "fim": 1.4
+     },
+     {
+      "w": " chuva",
+      "ini": 1.4,
+      "fim": 1.68
+     },
+     {
+      "w": " caía",
+      "ini": 1.68,
+      "fim": 2.1
+     },
+     {
+      "w": " sem",
+      "ini": 2.1,
+      "fim": 2.36
+     },
+     {
+      "w": " parar",
+      "ini": 2.36,
+      "fim": 2.7
+     },
+     {
+      "w": " sobre",
+      "ini": 2.7,
+      "fim": 3.06
+     },
+     {
+      "w": " o",
+      "ini": 3.06,
+      "fim": 3.18
+     },
+     {
+      "w": " telhado",
+      "ini": 3.18,
+      "fim": 3.56
+     },
+     {
+      "w": " da",
+      "ini": 3.56,
+      "fim": 3.7
+     },
+     {
+      "w": " casa",
+      "ini": 3.7,
+      "fim": 3.92
+     },
+     {
+      "w": " velha,",
+      "ini": 3.92,
+      "fim": 4.48
+     },
+     {
+      "w": " e",
+      "ini": 4.74,
+      "fim": 4.92
+     },
+     {
+      "w": " ninguém",
+      "ini": 4.92,
+      "fim": 5.14
+     },
+     {
+      "w": " imaginava",
+      "ini": 5.14,
+      "fim": 5.84
+     },
+     {
+      "w": " que,",
+      "ini": 5.84,
+      "fim": 6.1
+     },
+     {
+      "w": " ao",
+      "ini": 6.58,
+      "fim": 6.7
+     },
+     {
+      "w": " amanhecer,",
+      "ini": 6.7,
+      "fim": 7.3
+     },
+     {
+      "w": " tudo",
+      "ini": 7.94,
+      "fim": 8.08
+     },
+     {
+      "w": " teria",
+      "ini": 8.08,
+      "fim": 8.38
+     },
+     {
+      "w": " mudado",
+      "ini": 8.38,
+      "fim": 8.82
+     },
+     {
+      "w": " para",
+      "ini": 8.82,
+      "fim": 9.02
+     },
+     {
+      "w": " sempre.",
+      "ini": 9.02,
+      "fim": 9.48
+     }
+    ]
+   },
+   {
+    "frase": 4,
+    "ref": "O cachorro olhou para a porta, depois para o dono, e naquele silêncio cheio de significado, os dois entenderam exatamente o que precisava ser feito.",
+    "hyp": " O cachorro olhou para a porta.  Depois para o dono.  E naquele silêncio cheio de significado,  os dois entenderam exatamente o que precisava ser feito.",
+    "wer_acentos": 0.0,
+    "wer_sem_acentos": 0.0,
+    "palavras": [
+     {
+      "w": " O",
+      "ini": 0.0,
+      "fim": 0.32
+     },
+     {
+      "w": " cachorro",
+      "ini": 0.32,
+      "fim": 0.7
+     },
+     {
+      "w": " olhou",
+      "ini": 0.7,
+      "fim": 0.96
+     },
+     {
+      "w": " para",
+      "ini": 0.96,
+      "fim": 1.14
+     },
+     {
+      "w": " a",
+      "ini": 1.14,
+      "fim": 1.24
+     },
+     {
+      "w": " porta.",
+      "ini": 1.24,
+      "fim": 1.62
+     },
+     {
+      "w": " Depois",
+      "ini": 2.16,
+      "fim": 2.4
+     },
+     {
+      "w": " para",
+      "ini": 2.4,
+      "fim": 2.68
+     },
+     {
+      "w": " o",
+      "ini": 2.68,
+      "fim": 2.78
+     },
+     {
+      "w": " dono.",
+      "ini": 2.78,
+      "fim": 3.2
+     },
+     {
+      "w": " E",
+      "ini": 3.58,
+      "fim": 3.6
+     },
+     {
+      "w": " naquele",
+      "ini": 3.6,
+      "fim": 3.9
+     },
+     {
+      "w": " silêncio",
+      "ini": 3.9,
+      "fim": 4.52
+     },
+     {
+      "w": " cheio",
+      "ini": 4.52,
+      "fim": 4.92
+     },
+     {
+      "w": " de",
+      "ini": 4.92,
+      "fim": 5.0
+     },
+     {
+      "w": " significado,",
+      "ini": 5.0,
+      "fim": 5.88
+     },
+     {
+      "w": " os",
+      "ini": 6.28,
+      "fim": 6.42
+     },
+     {
+      "w": " dois",
+      "ini": 6.42,
+      "fim": 6.66
+     },
+     {
+      "w": " entenderam",
+      "ini": 6.66,
+      "fim": 7.4
+     },
+     {
+      "w": " exatamente",
+      "ini": 7.4,
+      "fim": 7.72
+     },
+     {
+      "w": " o",
+      "ini": 7.72,
+      "fim": 8.24
+     },
+     {
+      "w": " que",
+      "ini": 8.24,
+      "fim": 8.34
+     },
+     {
+      "w": " precisava",
+      "ini": 8.34,
+      "fim": 8.9
+     },
+     {
+      "w": " ser",
+      "ini": 8.9,
+      "fim": 9.1
+     },
+     {
+      "w": " feito.",
+      "ini": 9.1,
+      "fim": 9.42
+     }
+    ]
+   }
+  ],
+  "global_acentos": 15.29,
+  "global_sem_acentos": 15.29
+ }
+}

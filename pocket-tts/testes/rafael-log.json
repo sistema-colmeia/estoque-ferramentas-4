@@ -1,0 +1,40 @@
+frase 1: gen 2.56s dur 5.84s rtf 0.439
+frase 2: gen 3.11s dur 7.12s rtf 0.437
+frase 3: gen 4.39s dur 9.52s rtf 0.461
+frase 4: gen 3.87s dur 9.04s rtf 0.428
+{
+ "carga_modelo_s": 1.68,
+ "carga_voz_s": 0.0,
+ "sample_rate": 24000,
+ "pico_ram_mb": 1016.1,
+ "resultados": [
+  {
+   "frase": 1,
+   "gen_s": 2.56,
+   "dur_s": 5.84,
+   "rtf": 0.439,
+   "arquivo": "testes/rafael-s1.wav"
+  },
+  {
+   "frase": 2,
+   "gen_s": 3.11,
+   "dur_s": 7.12,
+   "rtf": 0.437,
+   "arquivo": "testes/rafael-s2.wav"
+  },
+  {
+   "frase": 3,
+   "gen_s": 4.39,
+   "dur_s": 9.52,
+   "rtf": 0.461,
+   "arquivo": "testes/rafael-s3.wav"
+  },
+  {
+   "frase": 4,
+   "gen_s": 3.87,
+   "dur_s": 9.04,
+   "rtf": 0.428,
+   "arquivo": "testes/rafael-s4.wav"
+  }
+ ]
+}

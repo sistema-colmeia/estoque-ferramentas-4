@@ -1,0 +1,40 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Install the renderer (three, headless-gl, pngjs)
+        run: npm run setup
+      - name: Install the type checker
+        run: npm install --omit=optional --legacy-peer-deps --no-audit --no-fund
+      - name: Test
+        run: npm test
+      - name: Check the type declarations
+        run: npm run types
+      - name: Render the starter scene headless, and export it as GLB
+        run: |
+          node skills/claymation/scripts/render.mjs skills/claymation/assets/scenes/starter.js --still 0.5 --out out/starter
+          node skills/claymation/scripts/render.mjs skills/claymation/assets/scenes/starter.js --glb --out out/starter
+      - uses: actions/upload-artifact@v4
+        with:
+          name: starter-node${{ matrix.node }}
+          path: |
+            out/starter.png
+            out/starter.glb

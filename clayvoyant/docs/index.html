@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fast One · Clayvoyant</title>
+<meta name="description" content="An 82-second clay stop-motion film made entirely by Clayvoyant from two scene files and one page of character descriptions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Bowlby+One+SC&family=Noto+Sans+Symbols+2&family=Rubik+Doodle+Shadow&display=swap">
+<style>
+  :root { --bg: #f6f3ee; --ink: #1c1c1e; --muted: #45454a; --rule: #ddd6cb; --accent: #23493b;
+          --text: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", "Noto Sans Symbols 2", system-ui, sans-serif;
+          --heading: "Bowlby One SC", "Noto Sans Symbols 2", system-ui, sans-serif;
+          --title: "Rubik Doodle Shadow", "Bowlby One SC", "Noto Sans Symbols 2", system-ui, sans-serif;
+          --symbol: "Noto Sans Symbols 2", "Bowlby One SC", system-ui, sans-serif;
+          --system: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #141518; --ink: #ecebe8; --muted: #bdbcb7; --rule: #2c2d31; --accent: #8cc3ae; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 18px/1.65 var(--text); font-synthesis: none; }
+  main { max-width: 1040px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-family: var(--title); font-weight: 400; font-size: clamp(44px, 9vw, 84px); line-height: 1.05; margin: 0 0 16px; letter-spacing: 0; }
+  h2 { font-family: var(--heading); font-weight: 400; font-size: clamp(20px, 3vw, 24px); line-height: 1.3; margin: 56px 0 12px; letter-spacing: .03em; }
+  p { margin: 10px 0; color: var(--muted); }
+  a { color: var(--accent); text-underline-offset: .2em; }
+  strong { font-weight: 700; color: var(--ink); }
+  video { width: 100%; height: auto; display: block; border-radius: 10px; background: #000; margin: 24px 0 12px; font: 16px/1.4 var(--system); letter-spacing: normal; }
+  video::cue { font-family: var(--system); }
+  .specs { font-size: 16px; }
+  figure { margin: 28px 0 0; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 8px; }
+  figcaption { font-size: 16px; color: var(--muted); margin-top: 10px; }
+  code { font: inherit; font-size: .95em; color: var(--ink); padding: .05em .4em; border-radius: 5px; background: rgba(35, 73, 59, .09); }
+  @media (prefers-color-scheme: dark) { code { background: rgba(140, 195, 174, .12); } }
+  details { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--rule); }
+  summary { font-family: var(--heading); font-size: 17px; letter-spacing: .02em; cursor: pointer; color: var(--accent); list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "\25B6"; font-family: var(--symbol); font-size: .7em; display: inline-block; width: 1.8em; text-align: center; vertical-align: .12em; transition: transform .2s ease; }
+  details[open] > summary::before { transform: rotate(90deg); }
+  details p, details ul { color: var(--muted); }
+  ul { margin: 10px 0; padding: 0; list-style: none; }
+  li { position: relative; margin: 6px 0; padding-left: 1.6em; }
+  li::before { content: "\2726"; font-family: var(--symbol); color: var(--accent); position: absolute; left: 0; }
+  .x-film { display: flex; flex-direction: column; align-items: center; margin: 28px 0 0; }
+  .x-film blockquote { margin: 0; padding: 12px 16px; border-left: 3px solid var(--accent); color: var(--muted); max-width: 550px; }
+  .x-film figcaption { text-align: center; }
+  footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 16px; color: var(--muted); }
+  .sep { font-family: var(--symbol); color: var(--accent); margin: 0 .55em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Fast One</h1>
+  <p>A clay stop-motion short made by <a href="https://github.com/xIBBAx/clayvoyant">Clayvoyant</a> and its clay engine, Sultan, from two scene files and one page of character descriptions. Nobody opened Blender, drew anything or recorded a voice.</p>
+
+  <video controls preload="metadata" playsinline poster="media/film/the-fast-one-poster.jpg">
+    <source src="media/the-fast-one.mp4" type="video/mp4">
+    <track kind="subtitles" src="media/the-fast-one.en-GB.vtt" srclang="en" label="English" default>
+    Your browser cannot play this video. <a href="media/the-fast-one.mp4">Download it</a> (6.6 MB).
+  </video>
+  <p class="specs">Seventeen filmed shots, thirteen voiced lines. Made with <code>sastudio film examples/the-fast-one --preset preview</code> in 55 minutes on a laptop GeForce GTX 1660 Ti.</p>
+
+  <h2 id="where-clayvoyant-began">Where Clayvoyant began</h2>
+  <p>I first made a 29-minute clay stop-motion film to teach information security at my father's workplace. It was hard to build: I had to join many tools together, work around the limits of my hardware, and write my own pipeline to sculpt, animate, voice, light and film every scene.</p>
+  <p>Nobody making an awareness or classroom film should have to rebuild all of that, or spend a paid video-generation quota on every scene. So I turned what I built into Clayvoyant and made it open source. You write the people, their lines and the places in a few text files; it sculpts the cast, builds the set, directs the cameras, voices the lines and puts the film together on your own computer.</p>
+  <p>It still needs Python, FFmpeg and, for clay, Blender, and rendering takes time: The Fast One took 55 minutes on a laptop graphics card. What it saves you is the patchwork of tools, and with the free voices there is nothing to pay per film.</p>
+
+  <figure class="x-film">
+    <blockquote class="twitter-video" data-status="hidden" data-dnt="true"><p lang="en" dir="ltr">7 days. One laptop. A GTX 1660 Ti with 6GB VRAM and 7.7GB usable RAM.<br><br>41,562 frames. 28 minutes, 51 seconds.<br><br>Been working nonstop with opus 5.5 max on a clay-style stop motion film about Information Security Management and it&#39;s finally finished.<br><br>The idea was to create&hellip; <a href="https://t.co/iyL3YVG1Go">https://t.co/iyL3YVG1Go</a> <a href="https://t.co/49i99ubw8n">pic.twitter.com/49i99ubw8n</a></p>&mdash; Ibrahim Sultan (@Ibrahimsultan__) <a href="https://x.com/Ibrahimsultan__/status/2120085613441696069?ref_src=twsrc%5Etfw">November 10, 2026</a></blockquote>
+    <figcaption>The original film, complete: 28 minutes 51 seconds. <a href="https://x.com/Ibrahimsultan__/status/2120085613441696069">Watch on X</a></figcaption>
+  </figure>
+  <script>
+    (function () {
+      var q = document.querySelector(".x-film blockquote");
+      if (q && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) q.setAttribute("data-theme", "dark");
+      var s = document.createElement("script");
+      s.async = true; s.src = "https://platform.twitter.com/widgets.js"; s.charset = "utf-8";
+      document.body.appendChild(s);
+    })();
+  </script>
+
+  <details>
+    <summary>What went into the original, and what Clayvoyant does now</summary>
+    <p><strong>The original:</strong> Blender for the clay; Remotion and FFmpeg for compositing and the edit; Sarvam Bulbul and ElevenLabs for the voices; Mixkit music and sound effects; Poly Haven models and textures and Pexels footage for the rain; lettering from an alphabet I drew in code; Earshot to check the sound; and AI-assisted engineering throughout. I also tried Tripo3D and BlenderKit for models, but neither made it into the final film.</p>
+    <p><strong>Clayvoyant:</strong></p>
+    <ul>
+      <li>Clay characters sculpted from a short description, no two alike.</li>
+      <li>Faces that act, hands with fingers, and gestures.</li>
+      <li>Eight reusable sets, lighting moods, and a planner that directs the cameras.</li>
+      <li>Lip sync, subtitles, and one film per language.</li>
+      <li>Kokoro voices, free and local; Sarvam or ElevenLabs with your own key.</li>
+      <li>Only what you change is filmed again, and a stopped render picks up where it left off.</li>
+      <li>Quicker drawn films without Blender, phone videos and printable posters.</li>
+    </ul>
+  </details>
+
+  <h2>What changed, frame by frame</h2>
+  <p>Each pair is two real renders of the same moment: on the left before a fix, on the right after it.</p>
+
+  <figure><img src="media/proof/eyelines.jpg" alt="Left: Tara stands square to the camera while Bashir talks to her. Right: the same frame after the fix, Tara turned towards Bashir." loading="lazy">
+    <figcaption>People turn to the person they talk to. Every standing spot used to pin a body to the lens.</figcaption></figure>
+  <figure><img src="media/proof/framing-wide.jpg" alt="Left: the speaker cut in half by the left edge of a wide shot. Right: the same wide with her fully inside the frame." loading="lazy">
+    <figcaption>Everyone a shot is on stays inside the frame: heads are projected through the real lens.</figcaption></figure>
+  <figure><img src="media/proof/over-the-shoulder.jpg" alt="Left: an over-the-shoulder shot that shows the back of the speaker's head. Right: the same line filmed from the front, her face and her phone visible." loading="lazy">
+    <figcaption>No shot shows the back of a speaker's head.</figcaption></figure>
+  <figure><img src="media/proof/reaction-cut.jpg" alt="Left: Odile speaking behind the counter. Right: the cut to Tara listening while Odile's line continues." loading="lazy">
+    <figcaption>A long line cuts to the listener between two words, where the speaker's mouth rests.</figcaption></figure>
+
+  <h2>Things a scene file can ask for</h2>
+  <figure><img src="media/proof/light-tuned.jpg" alt="Left: a close-up under the preset light. Right: the same close-up with a low warm key from the other side." loading="lazy">
+    <figcaption><code>direction.light</code>: the preset on the left, a low warm key from camera right on the right.</figcaption></figure>
+  <figure><img src="media/proof/laptop-closes.jpg" alt="A home office: Bashir's laptop is open as Tara walks in, and closed once she sits on the sofa." loading="lazy">
+    <figcaption><code>direction.props</code>: Bashir's laptop closes as Tara arrives.</figcaption></figure>
+  <figure><img src="media/proof/steam-and-clock.jpg" alt="Left: steam rising off a mug on a cafe table. Right: a wall clock reading five past seven." loading="lazy">
+    <figcaption><code>direction.dressing: [steam]</code> and <code>direction.clock: "07:05"</code>.</figcaption></figure>
+
+  <footer>Everything on this page apart from the original film was rendered by the code in the repository. <a href="https://github.com/xIBBAx/clayvoyant">Source, documentation and the sample project</a><span class="sep" aria-hidden="true">✦</span>MIT License<span class="sep" aria-hidden="true">✦</span>Ibrahim Sultan</footer>
+</main>
+</body>
+</html>

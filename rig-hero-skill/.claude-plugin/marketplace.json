@@ -1,0 +1,17 @@
+{
+  "name": "rig-hero-skill",
+  "owner": {
+    "name": "enoch3712"
+  },
+  "metadata": {
+    "description": "Six agent skills for original character art and skeletal animation."
+  },
+  "plugins": [
+    {
+      "name": "rig-hero",
+      "source": "./",
+      "description": "Build 2D skeletal animation from art and video. Compare references, rig 2K or 4K characters, swap equipment, transfer gestures and review Spine 4.2 exports.",
+      "version": "2.0.1"
+    }
+  ]
+}

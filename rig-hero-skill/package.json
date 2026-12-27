@@ -1,0 +1,27 @@
+{
+  "name": "rig-hero-skill",
+  "version": "2.0.1",
+  "description": "Agentic 2D skeletal animation for Codex and Claude Code. Create characters, transfer gestures, swap gear and verify Spine 4.2 exports.",
+  "type": "module",
+  "license": "MIT",
+  "author": "enoch3712",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enoch3712/rig-hero-skill.git"
+  },
+  "bin": {
+    "rig-hero": "skills/rig-hero/scripts/hero.mjs"
+  },
+  "files": [
+    "skills",
+    "plugin.json",
+    "docs/*.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=2 skills/rig-hero/scripts/gate.test.mjs tests/*.test.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}

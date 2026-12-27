@@ -1,0 +1,43 @@
+{
+  "_doc": "Example limits for gate.mjs. kinds.<idle|walk|run|move>.<checkId> is {max}, {min}, {min,max} or {equals}; a check with no limit here is not run. heroes.<id>.<kind>.<checkId> overrides one check for one hero (null switches it off); <id> is the metrics' 'char'. These values were calibrated on one game's accepted captures at 1600x900, 30 fps, about 0.55 screen px per skeleton unit, unlit: every px limit is in those screen pixels, so recalibrate on clips you have accepted by eye at your own capture size before trusting them. references/gate.md explains each check, which limits carry over, and how to set them for a first hero.",
+  "kinds": {
+    "idle": {
+      "errors": { "equals": 0 },
+      "seamMeanAbsDiff": { "max": 0.5 },
+      "soleDriftPx": { "max": 1 },
+      "chestBobPx": { "min": 0.8, "max": 3 },
+      "headAngleRangeDeg": { "max": 8 },
+      "framePopMeanAbsDiff": { "max": 6 },
+      "framePopRatio": { "max": 3.2 },
+      "holeMaxAreaPx": { "max": 12 },
+      "boxOverflowUnits": { "max": 0 }
+    },
+    "walk": {
+      "errors": { "equals": 0 },
+      "slidePxMax": { "max": 2 },
+      "groundSpeedRatio": { "min": 0.95, "max": 1.05 },
+      "stanceSymmetry": { "min": 0.7, "max": 1.43 },
+      "footfallsPerLoopMin": { "min": 1 },
+      "chestBobPx": { "min": 2, "max": 8 },
+      "holeMaxAreaPx": { "max": 12 },
+      "boxOverflowUnits": { "max": 0 }
+    },
+    "run": {
+      "errors": { "equals": 0 },
+      "slidePxMax": { "max": 2 },
+      "groundSpeedRatio": { "min": 0.95, "max": 1.05 },
+      "stanceSymmetry": { "min": 0.7, "max": 1.43 },
+      "footfallsPerLoopMin": { "min": 1 },
+      "chestBobPx": { "min": 4, "max": 14 },
+      "holeMaxAreaPx": { "max": 12 },
+      "boxOverflowUnits": { "max": 0 }
+    },
+    "move": {
+      "errors": { "equals": 0 },
+      "seamMeanAbsDiff": { "max": 0.5 },
+      "holeMaxAreaPx": { "max": 12 },
+      "boxOverflowUnits": { "max": 0 }
+    }
+  },
+  "heroes": {}
+}

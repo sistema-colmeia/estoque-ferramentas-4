@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-s3d/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Test and working output (regenerate with tests/run_inflate_tests.py)
+tests/out/
+/out/
+/input/
+/in/
+
+# .blend files stay local (private weapon templates and work files); only these two are shipped
+*.blend
+!docs/model-person.blend
+!skills/3d-inflate/references/scale/player_ped_ref.blend
+
+# Blender backups and autosaves
+*.blend1
+*.blend2
+*.blend@
+quit.blend
+
+# Generated game files outside the templates
+*.ydr
+*.ytd
+*.ytyp
+*.ybn
+!skills/3d-inflate/templates/**
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Agent local settings
+.claude/settings.local.json
+.serena/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+
+# Downloaded ambientCG materials (cache; re-download with scripts/textures/ambientcg.py)
+textures/ambientcg/
+
+# Local parquet data
+docs/parquet/
+
+# antislop agent skills (local only; reinstall with npx antislop-ai)
+.claude/skills/antislop*/
+CLAUDE.md
+.antislop-pixel/

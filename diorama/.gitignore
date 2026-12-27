@@ -1,0 +1,10 @@
+node_modules/
+*-look.png
+.DS_Store
+diorama-*.html
+
+# Default local visual-test artifacts.
+/work/
+
+# Agent worktrees
+.claude/worktrees/
